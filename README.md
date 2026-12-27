@@ -98,7 +98,7 @@ Customise Navi's settings by navigating to VS Code Settings (`Ctrl + ,` > Extens
 <br>
 
 ## Developers: Customisation for Forks, Branches and Clones
-***Hey! Listen!*** If you're interested in customising the phrases that Navi says, or perhaps add an extra colour combination, edit the source code and make the extension your own! Below is how to refreshing the code to view changes.
+***Hey! Listen!*** If you're interested in customising the phrases that Navi says, or perhaps add an extra colour combination, edit the source code and make the extension your own! Below is how to refresh the code to view changes.
 Navigate to the `navi-fairy-vscode-english` folder (not `media`) in your CLI.
 #### Powershell (Windows):
 ```powershell
